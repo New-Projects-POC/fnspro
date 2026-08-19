@@ -574,6 +574,29 @@ export const categoryPages = {
     "title": "Ear Protection",
     "bannerImage": "https://suresafety.com/wp-content/uploads/2025/12/Ear-Protection-Banner.webp",
     "subcategories": [
+            {
+        "id": "10",
+        "label": "Ear Muffs",
+        "image": "https://suresafety.com/wp-content/uploads/2026/01/1764584796-Ear Muff.jpg",
+        "products": [
+          {
+            "slug": "foldable-earmuffs",
+            "name": "Foldable Earmuffs",
+            "image": "https://suresafety.com/wp-content/uploads/2026/01/FOLDABLE-1.png",
+            "link": "https://suresafety.com/product/foldable-earmuffs",
+            "pdfUrl": "",
+            "videoUrl": ""
+          },
+          {
+            "slug": "helmet-mounted-ear-muffs-universal",
+            "name": "Helmet Mounted Ear Muffs Universal",
+            "image": "https://suresafety.com/wp-content/uploads/2026/01/hm-1.png",
+            "link": "https://suresafety.com/product/helmet-mounted-ear-muffs-universal",
+            "pdfUrl": "",
+            "videoUrl": ""
+          }
+        ]
+      },
       {
         "id": "8",
         "label": "Ear Plugs",
@@ -605,29 +628,7 @@ export const categoryPages = {
           }
         ]
       },
-      {
-        "id": "10",
-        "label": "Ear Muffs",
-        "image": "https://suresafety.com/wp-content/uploads/2026/01/1764584796-Ear Muff.jpg",
-        "products": [
-          {
-            "slug": "helmet-mounted-ear-muffs-universal",
-            "name": "Helmet Mounted Ear Muffs Universal",
-            "image": "https://suresafety.com/wp-content/uploads/2026/01/hm-1.png",
-            "link": "https://suresafety.com/product/helmet-mounted-ear-muffs-universal",
-            "pdfUrl": "",
-            "videoUrl": ""
-          },
-          {
-            "slug": "foldable-earmuffs",
-            "name": "Foldable Earmuffs",
-            "image": "https://suresafety.com/wp-content/uploads/2026/01/FOLDABLE-1.png",
-            "link": "https://suresafety.com/product/foldable-earmuffs",
-            "pdfUrl": "",
-            "videoUrl": ""
-          }
-        ]
-      }
+
     ]
   },
   "face-protection": {

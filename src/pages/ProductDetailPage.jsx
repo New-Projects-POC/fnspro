@@ -98,7 +98,7 @@ export default function ProductDetailPage() {
       </div>
 
       {/* ── SUBCATEGORY TABS (with images, matching the category page) ────── */}
-      {catData?.subcategories?.length > 0 && (
+      {/* {catData?.subcategories?.length > 0 && (
         <div className="sub_cat position-relative py-5 py-md-0">
           <div className="container">
             <div className="row">
@@ -112,18 +112,18 @@ export default function ProductDetailPage() {
                   {catData.subcategories.map((sub, idx) => {
                     const isActive = sub.label === product.subcategory
                     return (
-                      <li key={sub.id} className="col-sm-6 col-md-3 nav-item" role="presentation">
+                      <li key={sub.id} className="col-sm-6 col-md-3 nav-item" role="presentation"> */}
                         {/*
                           Clicking a subcategory tab navigates to the category page.
                           We encode the subcategory index in the URL hash so CategoryPage
                           can read it and pre-select that tab.
                         */}
-                        <Link
+                        {/* <Link
                           to={`/product-category/${catSlug}#sub-${idx}`}
                           className={`nav-link px-lg-4 p-3 w-100 rounded-3 d-flex align-items-center gap-2 text-decoration-none${isActive ? ' active' : ''}`}
-                        >
+                        > */}
                           {/* Subcategory image circle */}
-                          <div className="rounded_full subcat_btnimgbox bg-white">
+                          {/* <div className="rounded_full subcat_btnimgbox bg-white">
                             <img
                               src={sub.image}
                               alt=""
@@ -142,7 +142,8 @@ export default function ProductDetailPage() {
             </div>
           </div>
         </div>
-      )}
+      )} */}
+      
 
       {/* ── PRODUCT DETAIL ────────────────────────────────────────────────── */}
       <div className="prod_sec py-5">

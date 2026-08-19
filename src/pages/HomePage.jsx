@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import { navCategories } from '../data/productsData'
 import { categoryPages } from '../data/productsData'
+import LetsTalkSection from '../components/LetsTalkSection'
 
 const businessVerticals = [
   { title: 'Personal Protective Equipment', img: 'https://suresafety.com/wp-content/uploads/2025/11/PPE.png', link: '/products' },
@@ -14,10 +15,10 @@ export default function HomePage() {
   return (
     <div className="page-content">
       {/* VIDEO HERO BANNER */}
-      <div style={{ position: 'relative', overflow: 'hidden', minHeight: '85vh', background: '#1a1a1a', display:'flex', alignItems:'center', justifyContent:'center' }}>
+      <div style={{ position: 'relative', overflow: 'hidden', minHeight: '85vh', background: '#1a1a1a', display:'flex', alignItems:'center', justifyContent:'center' } }>
         <video
           autoPlay muted playsInline loop
-          src="https://res.cloudinary.com/dmgwwxfbi/video/upload/v1781084096/Cinematic_industrial_safety_co_ugiqpv.mp4"
+          src="https://res.cloudinary.com/dmgwwxfbi/video/upload/v1781296325/using_my_given_above_images_pu_1_ptswsg.mp4"
           style={{ position:'absolute', top:0, left:0, width:'100%', height:'100%', objectFit:'cover', opacity:0.6 }}
         />
         {/* <div style={{ position:'relative', zIndex:2, textAlign:'center', color:'#fff', padding:'2rem 1rem', maxWidth:800 }}>
@@ -106,12 +107,14 @@ export default function HomePage() {
   </div>
 </section>
 
+      <LetsTalkSection />
+
       {/* STATS */}
       <section style={{ background:'#111', color:'#fff', padding:'3rem 1.5rem', textAlign:'center' }}>
         <div className="container" style={{ maxWidth:900 }}>
           <h2 style={{ fontWeight:700, marginBottom:'2rem' }}>Our Numbers Speak.</h2>
           <div style={{ display:'grid', gridTemplateColumns:'repeat(auto-fill,minmax(150px,1fr))', gap:'2rem' }}>
-            {[['15+','Years Experience'],['500+','Products'],['1000+','Happy Clients'],['50+','Industry Sectors']].map(([num,label]) => (
+            {[['2200+','Products'],['5000+','Clients'],['10+','Industry Standard Certifications'],['50+','Industries we Serve']].map(([num,label]) => (
               <div key={label}>
                 <div style={{ fontSize:'2.5rem', fontWeight:900, color:'#ef7f1a', fontFamily:"'Akrobat Bold'"}}>{num}</div>
                 <div style={{ fontSize:'0.88rem', color:'#ccc', marginTop:4 }}>{label}</div>
